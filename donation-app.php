@@ -86,6 +86,7 @@ if (!class_exists('Donation_Campaigns')) {
             require_once plugin_dir_path(__FILE__) . 'includes/single-product.php';
             // use donation card layout inside the shop loop for donation products
             require_once plugin_dir_path(__FILE__) . 'includes/shop-cards.php';
+            require_once plugin_dir_path(__FILE__) . 'includes/demo-products.php';
         }
 
         public function enqueue_styles() {

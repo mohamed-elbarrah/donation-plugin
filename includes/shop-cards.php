@@ -25,7 +25,12 @@ add_action('woocommerce_before_shop_loop_item', function() {
             . ".post-" . $post_id . " .woocommerce-loop-product__title,\n"
             . ".post-" . $post_id . " .price,\n"
             . ".post-" . $post_id . " .button,\n"
-            . ".post-" . $post_id . " .wc-loop-product__title { display: none !important; }\n"
+            . ".post-" . $post_id . " .wc-loop-product__title,\n"
+            // WooCommerce Product Collection block markup (used by the /shop page)
+            . ".post-" . $post_id . " .wc-block-components-product-image,\n"
+            . ".post-" . $post_id . " .wp-block-post-title,\n"
+            . ".post-" . $post_id . " .wp-block-woocommerce-product-price,\n"
+            . ".post-" . $post_id . " .wp-block-woocommerce-product-button { display: none !important; }\n"
                 // hide product meta and category lists that some themes render under the card
                 . ".post-" . $post_id . " .entry-meta,\n"
                 . ".post-" . $post_id . " ul.entry-meta,\n"
